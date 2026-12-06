@@ -6,6 +6,7 @@
   <ItemGroup>
     <!-- LibVLCSharp.WinUI ships the full LibVLCSharp.dll; do not also reference the core LibVLCSharp package. -->
     <PackageReference Include="LibVLCSharp.WinUI" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" VersionOverride="10.0.28000.3231" />
     <PackageReference Include="Microsoft.WindowsAppSDK" />
   </ItemGroup>
   <ItemGroup>
