@@ -5,7 +5,7 @@
   <ItemGroup>
     <!-- App platform -->
     <PackageVersion Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
-    <PackageVersion Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2957" />
+    <PackageVersion Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.3231" />
     <PackageVersion Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <!-- Playback (LibVLC is LGPL-2.1, loaded dynamically) -->
     <PackageVersion Include="LibVLCSharp.WinUI" Version="3.10.2" />
